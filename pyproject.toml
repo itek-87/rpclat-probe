@@ -1,0 +1,12 @@
+[project]
+name = 'rpclat-probe'
+version = '0.1.0'
+description = 'Measure JSON-RPC latency and block freshness across endpoints.'
+requires-python = '>=3.10'
+authors = [{ name = 'Piotr Kaminski' }]
+
+[project.scripts]
+rpclat = 'rpclat.cli:main'
+
+[tool.setuptools.packages.find]
+include = ['rpclat*']
